@@ -1,0 +1,8 @@
+{
+  "name": "AI Signal Removal & Image Cleaning",
+  "description": "Scan and strip EXIF, metadata, and Content Credentials from images while identifying and correcting synthetic, plastic AI-generated patterns and over-smoothed details to read as authentic camera photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
